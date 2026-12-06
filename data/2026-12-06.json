@@ -1,0 +1,496 @@
+{
+  "briefs": [
+    {
+      "n": 14,
+      "place": "Moscow",
+      "text": "Kremlin wants Europe to clarify talks stance",
+      "source": "Reuters"
+    },
+    {
+      "n": 15,
+      "place": "Paris",
+      "text": "France to halve tourist visas for Russians",
+      "source": "Kyiv Independent"
+    },
+    {
+      "n": 16,
+      "place": "London",
+      "text": "Man City held 1-1 at Brentford",
+      "source": "Fanat.az"
+    },
+    {
+      "n": 17,
+      "place": "Jerusalem",
+      "text": "Eisenkot races midnight govt deadline",
+      "source": "Al Jazeera"
+    },
+    {
+      "n": 18,
+      "place": "Doha",
+      "text": "Sharaa hopes for Israel security deal",
+      "source": "AFP"
+    },
+    {
+      "n": 19,
+      "place": "Tehran",
+      "text": "Iran: ready for diplomacy or new war",
+      "source": "Reuters"
+    },
+    {
+      "n": 20,
+      "place": "Beirut",
+      "text": "Hezbollah vows protest campaign",
+      "source": "Arab News"
+    },
+    {
+      "n": 21,
+      "place": "Caracas",
+      "text": "Stones thrown at Machado convoy",
+      "source": "Reuters"
+    },
+    {
+      "n": 22,
+      "place": "Washington",
+      "text": "Democrats target Iran war funding",
+      "source": "AP"
+    },
+    {
+      "n": 23,
+      "place": "Simi Valley",
+      "text": "White House shifts $1.5tn defence plan",
+      "source": "Aviation Week"
+    },
+    {
+      "n": 24,
+      "place": "New York",
+      "text": "Solana holds near $57 amid rout",
+      "source": "Finnhub"
+    },
+    {
+      "n": 25,
+      "place": "London",
+      "text": "Gold $3,783, Brent $91.63 at weekend",
+      "source": "Report.az"
+    },
+    {
+      "n": 26,
+      "place": "Ladakh",
+      "text": "Votes counted for 8 hill councils",
+      "source": "Tribune India"
+    },
+    {
+      "n": 27,
+      "place": "Jeju",
+      "text": "Jeju braces for 120mm rain, gusts",
+      "source": "KMA"
+    },
+    {
+      "n": 28,
+      "place": "Bangkok",
+      "text": "BTS play final sold-out Bangkok night",
+      "source": "Bangkok Post"
+    },
+    {
+      "n": 29,
+      "place": "Hong Kong",
+      "text": "Clockenflap closes festival weekend",
+      "source": "Little Steps"
+    },
+    {
+      "n": 30,
+      "place": "Australia",
+      "text": "Heat above 45C forecast in places",
+      "source": "BOM"
+    },
+    {
+      "n": 31,
+      "place": "Melbourne",
+      "text": "Niemann leads Australian Open by four",
+      "source": "Reuters"
+    },
+    {
+      "n": 32,
+      "place": "Sydney",
+      "text": "Sydney FC host Melbourne Victory",
+      "source": "A-League"
+    },
+    {
+      "n": 33,
+      "place": "Cape Town",
+      "text": "Blitzboks chase third straight title",
+      "source": "CT News"
+    },
+    {
+      "n": 34,
+      "place": "Nairobi",
+      "text": "Kenya Power blackouts in five areas",
+      "source": "K24"
+    },
+    {
+      "n": 35,
+      "place": "Banjul",
+      "text": "Gambia awaits official election result",
+      "source": "Al Jazeera"
+    },
+    {
+      "n": 36,
+      "place": "Bissau",
+      "text": "Election day passes with no vote",
+      "source": "Vozia"
+    }
+  ],
+  "date_check": "Left out as earlier news: San Antonio ICE shooting and Fujian tunnel fire (4 Dec), Pakistan mine attack (4-5 Dec); SpaceX OneWeb launch moved to Monday. Not yet happened: Abu Dhabi F1 finale, North London derby, Gambia result due Sunday night, Israel deadline at midnight.",
+  "date_display": "Sunday 6 December 2026",
+  "date_short": "Sunday 6 December 2026",
+  "footer_left": "Every story here happened, or was first reported, on Sunday 6 December 2026 · Claims are attributed",
+  "lead_art_h": 80,
+  "lead_layout": "wide_first",
+  "leads": [
+   {
+    "n": 1,
+    "place": "Kyiv, Ukraine",
+    "domain": "War",
+    "region": "Europe",
+    "lat": 50.45,
+    "lon": 30.52,
+    "art": "war_city",
+    "art_params": {},
+    "status": "Officials say",
+    "source": "Reuters",
+    "headline": "Russian strikes kill at least 12 across Ukraine",
+    "summary": "At least 12 people were killed as Russian missiles and 123 drones hit cities across Ukraine; Kyiv said all 25 cruise missiles were shot down, but ballistic missiles struck the capital and the Kaniv dam."
+   },
+   {
+    "n": 2,
+    "place": "New York, USA",
+    "domain": "Markets",
+    "region": "Global",
+    "lat": 40.71,
+    "lon": -74.01,
+    "art": "market_down",
+    "status": "Reported",
+    "source": "Finnhub",
+    "art_params": {
+     "rows": [
+      [
+       "Bitcoin",
+       "$43,195"
+      ],
+      [
+       "Ether",
+       "$1,334"
+      ],
+      [
+       "Gold",
+       "$3,783"
+      ],
+      [
+       "Brent",
+       "$91.63"
+      ]
+     ]
+    },
+    "headline": "Bitcoin sinks to $43,195 as weekend rout deepens",
+    "summary": "Bitcoin slid to $43,195 in early Sunday trading, down 3.7% on the day and about 24% in five days, as Ether fell 5.5% to $1,334. Gold held at $3,783 and Brent crude at $91.63."
+   },
+   {
+    "n": 3,
+    "place": "Riyadh, Saudi Arabia",
+    "domain": "Middle East",
+    "region": "Middle East",
+    "lat": 24.71,
+    "lon": 46.68,
+    "art": "missile_field",
+    "art_params": {},
+    "status": "Officials say",
+    "source": "Reuters",
+    "headline": "Saudi coalition launches 'decisive response' to Houthis",
+    "summary": "The Saudi-led coalition said it launched a 'decisive response' after intercepting a Riyadh-bound missile and drone and a hit on Farasan port; it said a Houthi launch platform in Sanaa was destroyed."
+   }
+  ],
+  "mids": [
+   {
+    "n": 4,
+    "place": "Doha, Qatar",
+    "domain": "Ukraine war",
+    "region": "Europe",
+    "lat": 25.29,
+    "lon": 51.53,
+    "art": "flags",
+    "status": "Reported",
+    "source": "AP",
+    "art_params": {
+     "flag_a": [
+      [
+       1,
+       33,
+       105
+      ],
+      [
+       255,
+       255,
+       255
+      ],
+      [
+       200,
+       16,
+       46
+      ]
+     ],
+     "flag_b": [
+      [
+       255,
+       255,
+       255
+      ],
+      [
+       0,
+       57,
+       166
+      ],
+      [
+       213,
+       0,
+       50
+      ]
+     ]
+    },
+    "headline": "MI6 chief: 600,000 Russian troops killed",
+    "summary": "Over 600,000 Russian troops killed and 1.6m casualties, MI6 chief Metreweli said.",
+    "art_data": "MI6 estimate"
+   },
+   {
+    "n": 5,
+    "place": "Fort Hood, Texas",
+    "domain": "Justice",
+    "region": "Americas",
+    "lat": 31.13,
+    "lon": -97.78,
+    "art": "court",
+    "art_params": {},
+    "status": "Confirmed",
+    "source": "AP",
+    "headline": "Fort Hood gunman executed by firing squad",
+    "summary": "Executed for killing 13 in 2009; first US military execution since 1961.",
+    "art_data": "13 killed"
+   },
+   {
+    "n": 6,
+    "place": "Gaza City",
+    "domain": "Middle East",
+    "region": "Middle East",
+    "lat": 31.5,
+    "lon": 34.47,
+    "art": "generic",
+    "art_params": {},
+    "status": "Reported",
+    "source": "The National",
+    "headline": "Gaza ceasefire 'barely holding', forum told",
+    "summary": "'Barely holding': Mladenov on Gaza ceasefire and Hamas talks.",
+    "art_data": "barely holding"
+   },
+   {
+    "n": 7,
+    "place": "Barcelona, Spain",
+    "domain": "Football",
+    "region": "Europe",
+    "lat": 41.39,
+    "lon": 2.17,
+    "art": "generic",
+    "art_params": {},
+    "status": "Confirmed",
+    "source": "Reuters",
+    "headline": "Raphinha hits 100 Barca goals in 4-1 win",
+    "summary": "Two Raphinha goals made it 100 for Barca in a 4-1 win, their eighth straight.",
+    "art_data": "100 goals"
+   },
+   {
+    "n": 8,
+    "place": "Charlotte, USA",
+    "domain": "Sport",
+    "region": "Americas",
+    "lat": 35.23,
+    "lon": -80.84,
+    "art": "generic",
+    "art_params": {},
+    "status": "Confirmed",
+    "source": "Field Level Media",
+    "headline": "Wake Forest stun Miami 34-31 for ACC title",
+    "summary": "45-yard kick, 1:49 left: 34-31 over Miami, first ACC title in 20 years.",
+    "art_data": "34-31"
+   },
+   {
+    "n": 9,
+    "place": "Riyadh, Saudi Arabia",
+    "domain": "Sport",
+    "region": "Asia",
+    "lat": 24.71,
+    "lon": 46.68,
+    "art": "generic",
+    "art_params": {},
+    "status": "Confirmed",
+    "source": "UFC",
+    "headline": "Adesanya loses fifth straight in Riyadh",
+    "summary": "Fifth straight loss: Adesanya dropped a unanimous decision to Kopylov.",
+    "art_data": "fifth straight"
+   },
+   {
+    "n": 10,
+    "place": "South Australia",
+    "domain": "Weather",
+    "region": "Oceania",
+    "lat": -32.0,
+    "lon": 137.0,
+    "art": "climate",
+    "art_params": {},
+    "status": "Officials say",
+    "source": "BOM",
+    "headline": "Extreme fire danger in South Australia",
+    "summary": "Extreme danger across much of the state; winds gusting to about 90 km/h.",
+    "art_data": "extreme danger"
+   },
+   {
+    "n": 11,
+    "place": "Sa Kaeo, Thailand",
+    "domain": "Politics",
+    "region": "Asia",
+    "lat": 13.82,
+    "lon": 102.07,
+    "art": "vote",
+    "art_params": {},
+    "status": "Ongoing",
+    "source": "THAI.NEWS",
+    "headline": "Thailand votes in Sa Kaeo by-election",
+    "summary": "165,244 voters, three candidates, one vacant House seat in Sa Kaeo.",
+    "art_data": "165,244 voters"
+   },
+   {
+    "n": 12,
+    "place": "Peru",
+    "domain": "Politics",
+    "region": "Americas",
+    "lat": -12.05,
+    "lon": -77.04,
+    "art": "vote",
+    "art_params": {},
+    "status": "Ongoing",
+    "source": "JNE",
+    "headline": "Peru votes in 15 regional runoffs",
+    "summary": "12.47 million electors; no ticket reached 30% in October's first round.",
+    "art_data": "12.47 million"
+   },
+   {
+    "n": 13,
+    "place": "Rome, Italy",
+    "domain": "Health",
+    "region": "Europe",
+    "lat": 41.9,
+    "lon": 12.5,
+    "art": "crowd",
+    "art_params": {
+     "banner": "HEALTHCARE"
+    },
+    "status": "Reported",
+    "source": "Reuters",
+    "headline": "15,000 health workers march in Rome",
+    "summary": "15,000 doctors and nurses marched over funding and shortages.",
+    "art_data": "15,000 marching"
+   }
+  ],
+  "regions_bar": [
+   {
+    "name": "Europe",
+    "count": 7,
+    "color": [
+     46,
+     84,
+     138
+    ]
+   },
+   {
+    "name": "Asia",
+    "count": 6,
+    "color": [
+     52,
+     118,
+     124
+    ]
+   },
+   {
+    "name": "Middle East",
+    "count": 6,
+    "color": [
+     172,
+     42,
+     34
+    ]
+   },
+   {
+    "name": "Africa",
+    "count": 4,
+    "color": [
+     112,
+     84,
+     150
+    ]
+   },
+   {
+    "name": "Americas",
+    "count": 6,
+    "color": [
+     196,
+     132,
+     40
+    ]
+   },
+   {
+    "name": "Oceania",
+    "count": 4,
+    "color": [
+     110,
+     114,
+     122
+    ]
+   },
+   {
+    "name": "Global",
+    "count": 3,
+    "color": [
+     86,
+     128,
+     84
+    ]
+   }
+  ],
+  "regions_total": 7,
+  "standfirst": "Russian strikes kill 12 in Ukraine · Bitcoin sinks to $43,195 · Saudi coalition strikes back at Houthis",
+  "stats": [
+   {
+    "value": "12",
+    "label": "people killed in Russian strikes across Ukraine"
+   },
+   {
+    "value": "$43,195",
+    "label": "Bitcoin's price in early Sunday trading"
+   },
+   {
+    "value": "600,000",
+    "label": "Russian troops killed, MI6 chief says"
+   },
+   {
+    "value": "15,000",
+    "label": "health workers marching in Rome"
+   },
+   {
+    "value": "12.47m",
+    "label": "electors in Peru's regional runoffs"
+   },
+   {
+    "value": "45°C",
+    "label": "forecast heat in parts of Australia"
+   }
+  ],
+  "stories_total": 36,
+  "v27": true,
+  "weekday": "Sunday"
+}
